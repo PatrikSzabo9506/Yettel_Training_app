@@ -6,7 +6,24 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EF4DB8E82EF41FD20085434F /* Resolver in Frameworks */ = {isa = PBXBuildFile; productRef = EF4DB8E72EF41FD20085434F /* Resolver */; };
+		EF4DB8EC2EF41FD20085434F /* Resolver-Static in Frameworks */ = {isa = PBXBuildFile; productRef = EF4DB8EB2EF41FD20085434F /* Resolver-Static */; };
+		EFECEBB82EF424590059F9E5 /* GitHubNetworking in Frameworks */ = {isa = PBXBuildFile; productRef = EFECEBB72EF424590059F9E5 /* GitHubNetworking */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EF16E2812F0FE8FB00744314 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EF4DB8B12EF17C580085434F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EF4DB8B82EF17C580085434F;
+			remoteInfo = Yettel_trainingApp;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		EF16E27D2F0FE8FB00744314 /* Yettel_trainingAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Yettel_trainingAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EF4DB8B92EF17C580085434F /* Yettel_trainingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yettel_trainingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -18,9 +35,24 @@
 			);
 			target = EF4DB8B82EF17C580085434F /* Yettel_trainingApp */;
 		};
+		EFB75C4D2F95652A000C8DF1 /* Exceptions for "Yettel_trainingAppTests" folder in "Yettel_trainingAppTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			platformFiltersByRelativePath = {
+				GitRepositorySeachViewModelTests.swift = (ios, );
+			};
+			target = EF16E27C2F0FE8FB00744314 /* Yettel_trainingAppTests */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		EF16E27E2F0FE8FB00744314 /* Yettel_trainingAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				EFB75C4D2F95652A000C8DF1 /* Exceptions for "Yettel_trainingAppTests" folder in "Yettel_trainingAppTests" target */,
+			);
+			path = Yettel_trainingAppTests;
+			sourceTree = "<group>";
+		};
 		EF4DB8BB2EF17C580085434F /* Yettel_trainingApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -32,10 +64,20 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		EF16E27A2F0FE8FB00744314 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EF4DB8B62EF17C580085434F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EFECEBB82EF424590059F9E5 /* GitHubNetworking in Frameworks */,
+				EF4DB8EC2EF41FD20085434F /* Resolver-Static in Frameworks */,
+				EF4DB8E82EF41FD20085434F /* Resolver in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,6 +88,7 @@
 			isa = PBXGroup;
 			children = (
 				EF4DB8BB2EF17C580085434F /* Yettel_trainingApp */,
+				EF16E27E2F0FE8FB00744314 /* Yettel_trainingAppTests */,
 				EF4DB8BA2EF17C580085434F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,6 +97,7 @@
 			isa = PBXGroup;
 			children = (
 				EF4DB8B92EF17C580085434F /* Yettel_trainingApp.app */,
+				EF16E27D2F0FE8FB00744314 /* Yettel_trainingAppTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,6 +105,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		EF16E27C2F0FE8FB00744314 /* Yettel_trainingAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EF16E2832F0FE8FB00744314 /* Build configuration list for PBXNativeTarget "Yettel_trainingAppTests" */;
+			buildPhases = (
+				EF16E2792F0FE8FB00744314 /* Sources */,
+				EF16E27A2F0FE8FB00744314 /* Frameworks */,
+				EF16E27B2F0FE8FB00744314 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EF16E2822F0FE8FB00744314 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EF16E27E2F0FE8FB00744314 /* Yettel_trainingAppTests */,
+			);
+			name = Yettel_trainingAppTests;
+			packageProductDependencies = (
+			);
+			productName = Yettel_trainingAppTests;
+			productReference = EF16E27D2F0FE8FB00744314 /* Yettel_trainingAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		EF4DB8B82EF17C580085434F /* Yettel_trainingApp */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = EF4DB8CF2EF17C5F0085434F /* Build configuration list for PBXNativeTarget "Yettel_trainingApp" */;
@@ -78,6 +145,9 @@
 			);
 			name = Yettel_trainingApp;
 			packageProductDependencies = (
+				EF4DB8E72EF41FD20085434F /* Resolver */,
+				EF4DB8EB2EF41FD20085434F /* Resolver-Static */,
+				EFECEBB72EF424590059F9E5 /* GitHubNetworking */,
 			);
 			productName = Yettel_trainingApp;
 			productReference = EF4DB8B92EF17C580085434F /* Yettel_trainingApp.app */;
@@ -93,6 +163,10 @@
 				LastSwiftUpdateCheck = 2600;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
+					EF16E27C2F0FE8FB00744314 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = EF4DB8B82EF17C580085434F;
+					};
 					EF4DB8B82EF17C580085434F = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
@@ -107,17 +181,29 @@
 			);
 			mainGroup = EF4DB8B02EF17C580085434F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EF4DB8E62EF41FD20085434F /* XCRemoteSwiftPackageReference "Resolver" */,
+				0B621FBB2F956980006A2EF6 /* XCLocalSwiftPackageReference "GitHubNetworking" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = EF4DB8BA2EF17C580085434F /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				EF4DB8B82EF17C580085434F /* Yettel_trainingApp */,
+				EF16E27C2F0FE8FB00744314 /* Yettel_trainingAppTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		EF16E27B2F0FE8FB00744314 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EF4DB8B72EF17C580085434F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -128,6 +214,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		EF16E2792F0FE8FB00744314 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EF4DB8B52EF17C580085434F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -137,12 +230,69 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		EF16E2822F0FE8FB00744314 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EF4DB8B82EF17C580085434F /* Yettel_trainingApp */;
+			targetProxy = EF16E2812F0FE8FB00744314 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		EF16E2842F0FE8FB00744314 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CDN44FEZP9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.szabopatrik.yetteltrainingapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Yettel_trainingApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Yettel_trainingApp";
+			};
+			name = Debug;
+		};
+		EF16E2852F0FE8FB00744314 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CDN44FEZP9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.szabopatrik.yetteltrainingapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Yettel_trainingApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Yettel_trainingApp";
+			};
+			name = Release;
+		};
 		EF4DB8D02EF17C5F0085434F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = VF4KWB7X7K;
@@ -150,16 +300,19 @@
 				INFOPLIST_FILE = Yettel_trainingApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.patrikSzabo-Apps.Yettel-trainingApp";
+				PRODUCT_BUNDLE_IDENTIFIER = com.szabopatrik.yetteltrainingapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -175,6 +328,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = VF4KWB7X7K;
@@ -182,16 +336,18 @@
 				INFOPLIST_FILE = Yettel_trainingApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.patrikSzabo-Apps.Yettel-trainingApp";
+				PRODUCT_BUNDLE_IDENTIFIER = com.szabopatrik.yetteltrainingapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -326,6 +482,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		EF16E2832F0FE8FB00744314 /* Build configuration list for PBXNativeTarget "Yettel_trainingAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF16E2842F0FE8FB00744314 /* Debug */,
+				EF16E2852F0FE8FB00744314 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		EF4DB8B42EF17C580085434F /* Build configuration list for PBXProject "Yettel_trainingApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -345,6 +510,41 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0B621FBB2F956980006A2EF6 /* XCLocalSwiftPackageReference "GitHubNetworking" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = GitHubNetworking;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EF4DB8E62EF41FD20085434F /* XCRemoteSwiftPackageReference "Resolver" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hmlongco/Resolver.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EF4DB8E72EF41FD20085434F /* Resolver */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EF4DB8E62EF41FD20085434F /* XCRemoteSwiftPackageReference "Resolver" */;
+			productName = Resolver;
+		};
+		EF4DB8EB2EF41FD20085434F /* Resolver-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EF4DB8E62EF41FD20085434F /* XCRemoteSwiftPackageReference "Resolver" */;
+			productName = "Resolver-Static";
+		};
+		EFECEBB72EF424590059F9E5 /* GitHubNetworking */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GitHubNetworking;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = EF4DB8B12EF17C580085434F /* Project object */;
 }
